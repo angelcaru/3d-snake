@@ -39,7 +39,7 @@ void usage(FILE *stream, const char *program_name) {
 }
 
 void common_cflags(Cmd *cmd) {
-    cmd_append(cmd, "-Wall", "-Wextra", "-g");
+    cmd_append(cmd, "-Wall", "-Wextra", "-gdwarf");
 }
 
 int main(int argc, char **argv) {
@@ -96,7 +96,7 @@ int main(int argc, char **argv) {
             cmd_append(&cmd, "-o", "./build/main");
             cmd_append(&cmd, "./src/main.c");
             cmd_append(&cmd, "-I.", "-I./raylib/");
-            cmd_append(&cmd, "-L./raylib/", "-lraylib", "-lm");
+            cmd_append(&cmd, "-L./raylib/", "-lraylib", "-lm", "-lX11");
             break;
         case TARGET_WINDOWS:
             cmd_append(&cmd, "x86_64-w64-mingw32-gcc");
