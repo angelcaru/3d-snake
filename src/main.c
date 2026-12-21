@@ -429,6 +429,7 @@ int main(void) {
     game_init(&game);
 
     InitWindow(640, 480, "3D Snake Game");
+    SetTargetFPS(60);
     DisableCursor();
 
 #ifdef PLATFORM_WEB
