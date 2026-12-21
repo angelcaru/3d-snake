@@ -4,7 +4,7 @@ Snake Game, but in 3D
 ## Quick Start
 ```console
 $ cc -o nob nob.c
-$ ./nob run
+$ ./nob -r
 ```
 
 ## Controls
